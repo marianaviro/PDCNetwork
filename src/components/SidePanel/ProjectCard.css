@@ -1,0 +1,57 @@
+.project-card {
+  padding: var(--spacing-md);
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius);
+  cursor: pointer;
+  transition: box-shadow var(--transition-fast), border-color var(--transition-fast);
+}
+
+.project-card:hover {
+  border-color: var(--color-accent);
+  box-shadow: var(--shadow-sm);
+}
+
+.project-card__name {
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-primary);
+  margin-bottom: var(--spacing-xs);
+}
+
+.project-card__description {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  line-height: 1.4;
+  margin-bottom: var(--spacing-sm);
+}
+
+.project-card__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-xs);
+}
+
+.project-card__tag {
+  font-size: var(--font-size-xs);
+  padding: 2px var(--spacing-sm);
+  border-radius: var(--border-radius-sm);
+  font-weight: var(--font-weight-medium);
+  white-space: nowrap;
+}
+
+.project-card__tag--institution {
+  background-color: var(--color-tag-bg);
+  color: var(--color-tag-text);
+}
+
+.project-card__tag--year {
+  background-color: var(--color-tag-green-bg);
+  color: var(--color-tag-green-text);
+  border: 1px solid #BBF7D0;
+}
+
+.project-card__tag--team {
+  background-color: var(--color-tag-green-bg);
+  color: var(--color-tag-green-text);
+  border: 1px solid #BBF7D0;
+}

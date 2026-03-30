@@ -1,0 +1,19 @@
+.bubble-map {
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.bubble-map__tooltip {
+  font-family: var(--font-family);
+  font-size: var(--font-size-sm);
+  padding: var(--spacing-sm) var(--spacing-md);
+  border-radius: var(--border-radius-sm);
+  box-shadow: var(--shadow-md);
+}
+
+/* Override leaflet defaults */
+.leaflet-container {
+  background-color: #e8ecf0;
+  font-family: var(--font-family);
+}
